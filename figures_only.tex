@@ -1,0 +1,839 @@
+\documentclass[12pt,american]{article}
+\usepackage{caption}
+\usepackage{pdflscape}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{color}
+\usepackage{amsfonts, amsmath, amsthm, amssymb}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{cancel}
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+\microtypesetup{expansion=false}
+\usepackage[textsize=scriptsize, colorinlistoftodos]{todonotes}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{subcaption}\usepackage{booktabs}
+\usepackage{pgfplots}
+\usepackage{placeins}
+\pgfplotsset{compat=newest}
+\usepackage{xcolor}
+\usepgfplotslibrary{groupplots}
+\usepgfplotslibrary{statistics}
+\usepgfplotslibrary{dateplot}
+ \captionsetup[sub]{labelfont=bf}
+\usepackage{setspace}
+\usepackage{subcaption}
+\usepackage[labelfont=bf]{caption} 
+\onehalfspacing
+\usepackage{mathrsfs}
+\usepackage[authoryear]{natbib}
+\usepackage{tcolorbox}
+\usepackage[shortlabels]{enumitem}
+\usepackage{ushort}
+\definecolor{burntorange}{RGB}{204,85,0}
+\definecolor{recrown}{rgb}{0.6,0,0.0}
+\definecolor{arsenic}{rgb}{0.23, 0.27, 0.29}
+\definecolor{bistre}{rgb}{0.24, 0.17, 0.12}
+\definecolor{bedfellow}{rgb}{0.98,0.92,0.73}
+\definecolor{coolblack}{rgb}{0.0, 0.18, 0.39}
+\definecolor{linknavy}{rgb}{0.0, 0.0, 0.5}
+\definecolor{linkpurple}{rgb}{0.5, 0.0, 0.5}
+\usepackage{hyperref}
+\hypersetup{
+    pdfpagemode=UseNone,
+    colorlinks=true,
+    anchorcolor= linkpurple,
+    filecolor  = linkpurple,
+    linkcolor  = linkpurple,
+    menucolor  = linkpurple,
+    urlcolor   = linknavy,
+    citebordercolor = 1 0 0,
+    menubordercolor = 1 0 0,
+    urlbordercolor = 1 0 0,
+    citecolor = linknavy,
+    runbordercolor = 1 0 0}
+\theoremstyle{definition}
+\newtheorem{defn}{Definition}
+\newtheorem*{defn*}{Definition}
+\theoremstyle{plain}
+\newtheorem{lem}{Lemma}
+\newtheorem{rem}{Remark}
+\newtheorem*{rem*}{Remark}
+\theoremstyle{plain}
+\newtheorem{prop}{Proposition}
+\theoremstyle{plain}
+\newtheorem{cor}{Corollary}
+\theoremstyle{remark}
+\newtheorem*{claim*}{Claim}
+\theoremstyle{plain}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{plain}
+\newtheorem{condition}{Condition}
+\newcommand{\overbar}[1]{\mkern 3.6mu\overline{\mkern-1.5mu#1\mkern-1.5mu}\mkern 3.6mu}
+\newcommand{\overbarshort}[1]{\mkern 3.6mu\overline{\mkern-3.5mu#1\mkern-3.5mu}\mkern 3.6mu}
+\newcommand*\olinez[1]{%
+  \vbox{%
+    \hrule height 0.7pt
+    \kern0.3ex
+    \hbox{%
+      \kern-0.05em
+      \ifmmode#1\else\ensuremath{#1}\fi
+      \kern-0.05em
+    }
+  }
+}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\xbar}{\bar{x}}
+
+\newcommand*\oline[1]{%
+  \vbox{%
+    \hrule height 0.3pt%
+    \kern0.25ex%
+    \hbox{%
+      \kern-0.1em%
+      \ifmmode#1\else\ensuremath{#1}\fi%
+      \kern-0.1em%
+    }%
+  }%
+}
+
+\interfootnotelinepenalty=10000 
+
+\DeclareMathOperator*{\argmin}{argmin}\DeclareMathOperator*{\plim}{plim}
+\DeclareMathOperator*{\Max}{max}
+\setlength{\parskip}{5pt}
+
+\setlength{\marginparwidth}{0.8in}
+\definecolor{navy}{RGB}{0,0,180}
+   
+\usepackage{mathtools}
+\ushortCreate()[-.15\ht0]{ushort}
+
+\global\long\def\argmax{\operatornamewithlimits{argmax}}
+\newcommand*{\QED}{\qed}
+
+\providecommand{\YL}{\mathcal{C}_0^{L}}
+\providecommand{\YN}{\mathcal{C}_0}
+\providecommand{\Hone}{\mathcal{C}_0^{H}}
+\providecommand{\DU}{D_U}
+\providecommand{\DK}{D_K}
+\usepackage{tikz, pgfplots}
+\usetikzlibrary{patterns}
+\usepackage{tikzscale}
+\usepackage{adjustbox}
+
+\newcommand{\dd}{\,\mathrm{d}}
+
+\usetikzlibrary{calc,positioning,tikzmark,patterns,arrows,decorations,decorations.pathmorphing,decorations.text,decorations.pathreplacing}
+ \mathtoolsset{showonlyrefs=false} 
+\graphicspath{{figures/}}
+
+\newlabel{eq:knot-derivatives}{{C.8}{}{Reference to full paper}{}{}}
+\newlabel{subsec:ge_robustness}{{3.4}{}{Reference to full paper}{}{}}
+\newlabel{app:calibration}{{A.3}{}{Reference to full paper}{}{}}
+\newlabel{app:proof}{{B.4}{}{Reference to full paper}{}{}}
+\newlabel{app:higher-order}{{C.4}{}{Reference to full paper}{}{}}
+\newlabel{eq:C2}{{9}{}{Reference to full paper}{}{}}
+\newlabel{eq:C3}{{10}{}{Reference to full paper}{}{}}
+\newlabel{eq:split1}{{11}{}{Reference to full paper}{}{}}
+\bibcite{auclert2024intertemporal}{{1}{2024}{{Auclert et~al.}}{{Auclert, Rognlie and Straub}}}
+\begin{document}
+
+\clearpage
+\begin{figure}[tt]
+\centering
+\begin{subfigure}[t]{0.5122\textwidth}\centering
+  \subcaption{{Cash-on-hand distribution and MPCs}}\label{fig:wealthdist}
+  \begin{tikzpicture}
+    \node[anchor=south west, inner sep=0] (figoneb) at (0,0)
+  {\includegraphics[width=\linewidth]{fig01a.pdf}};
+    \begin{scope}[x={(figoneb.south east)}, y={(figoneb.north west)}]
+        \node[overlay, font=\small, rotate=90, anchor=center] at (1.0451,0.5506) {Share of households};
+    \end{scope}
+  \end{tikzpicture}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.4416\textwidth}\centering
+  \subcaption{MPC distribution}\label{fig:mpcdist}
+  \begin{tikzpicture}
+    \node[anchor=south west, inner sep=0] (mpcB) at (0,0)
+      {\includegraphics[width=\linewidth]{fig01b.pdf}};
+  \end{tikzpicture}
+\end{subfigure}
+\caption{Steady-state cash-on-hand distribution and MPCs}
+\label{fig:wealthdist_mpc}
+\vspace{10pt}
+\parbox{\linewidth}{\small\textit{Note:} The left axis of panel (a) plots the local MPC $\frak{m}(x,y^{P})$ as a function of cash-on-hand $x$ for two households with the median $\beta_i$ that differ in the persistent component of earnings: one in the bottom 10\% (the persistent state that contains the 10th percentile) and one in the top 10\% (the persistent state that contains the 90th percentile).  The right axis of panel (a) presents the distribution of cash-on-hand among households with the median $\beta_i$, in \$5K bins up to \$125K; the bar on the right shows the share of these households with cash-on-hand above \$125K. Panel (b) presents the distribution of local MPCs. The dashed and dash-dotted vertical lines mark the average local MPC and the average MPC out of \$1K, respectively.}
+\end{figure}
+
+\clearpage
+\begin{figure}[!tbp]
+\centering
+\captionsetup{justification=raggedright, singlelinecheck=false}%
+\begin{minipage}[t]{\linewidth}
+\subcaption{Aggregate effects of a one-time transfer in partial equilibrium}%
+\label{fig:pe_lnl_impact}%
+\vspace{2pt}
+\makebox[\linewidth][l]{\hspace*{-0.015cm}%
+\begin{minipage}[t]{0.68\linewidth}%
+\includegraphics[width=1.05\linewidth]{fig02a.pdf}
+\end{minipage}%
+\hspace{\dimexpr 0.04\linewidth - 0.3cm\relax}%
+\begin{minipage}[t]{0.28\linewidth}%
+\vspace{-7.cm}
+\centering
+\includegraphics[width=1.05\linewidth]{fig02a_legend.pdf}
+\end{minipage}%
+}%
+\end{minipage}
+
+\vspace{20pt}
+
+\begin{minipage}[t]{\linewidth}
+\subcaption[Ratio of linear to nonlinear aggregate consumption response]{Ratio of linear to nonlinear aggregate consumption response}
+\label{fig:pe_lnl_ratio}%
+\vspace{2pt}
+\makebox[\linewidth][l]{
+\begin{minipage}[t]{0.68\linewidth}%
+\includegraphics[width=1.05\linewidth]{fig02b.pdf}%
+\end{minipage}%
+\hspace{\dimexpr 0.04\linewidth + 0.15cm\relax}%
+\begin{minipage}[t]{0.28\linewidth}%
+\vspace{-6.9cm}
+\centering
+\includegraphics[width=1.2\linewidth]{fig02b_legend.pdf}%
+\end{minipage}}
+\end{minipage}
+\caption{Partial-equilibrium effects of a one-time transfer}
+
+\vspace{10pt}
+\label{fig:pe_combined}
+\noindent\begin{minipage}{0.99\textwidth}
+{\small
+\textit{Notes:} Panel (a) shows the first-quarter consumption response, $\mathcal{C}_0(\Delta)-\mathcal{C}_0(0)$, and the transfer $\Delta$, both as a percentage of annual GDP.
+Panel (b) presents the ratio of the linear to the nonlinear consumption response
+for different model specifications. See Table \ref{tab:pe_calib} in
+Appendix~\ref{app:calibration} for more details.}
+\end{minipage}
+\end{figure}
+
+\clearpage
+\begin{figure}[tbp]
+\centering
+\begin{subfigure}[t]{0.48\textwidth}\centering
+  \subcaption{Decomposition of the linear--nonlinear gap}\label{fig:extensive_intensive0}
+  \includegraphics[width=\linewidth]{fig03a.pdf}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}\centering
+  \subcaption{Share of constrained households}\label{fig:pe_constrained_share}
+  \includegraphics[width=\linewidth]{fig03b.pdf}
+\end{subfigure}
+\caption[Decomposition of the linear--nonlinear gap and the constrained share]{Decomposition of the linear--nonlinear gap and the constrained share}
+\label{fig:extensive_intensive_combined}
+\vspace{10pt}
+\parbox{\linewidth}{\small\textit{Note:}
+In panel (a), the dash-dotted line (``fixed-constrained-share series'')
+assigns consumption $x+\Delta$ to initially constrained households
+and uses the fully nonlinear consumption response of initially
+unconstrained households.
+Panel (b) presents the share of constrained households at $t=0$
+as a function of $\Delta$.}
+\end{figure}
+
+\clearpage
+\begin{figure}[tt]
+\centering
+
+\begin{subfigure}[t]{0.49\textwidth}\centering
+  \subcaption{Consumption response (full range)}
+  \begin{tikzpicture}
+    \node[anchor=south west, inner sep=0] (ordersplot) at (0,0)
+      {\includegraphics[width=\linewidth]{fig04a.pdf}};
+    \begin{scope}[x={(ordersplot.south east)}, y={(ordersplot.north west)}]
+      \fill[white] (0.008,0.115) rectangle (0.063,0.983);
+      \node[rotate=90, font=\footnotesize] at (0.0353,0.549)
+        {
+        \% of annual GDP};
+    \end{scope}
+  \end{tikzpicture}
+  \label{fig:higher-ordera}
+\end{subfigure} \hfill
+\begin{subfigure}[t]{0.49\textwidth}\centering
+  \subcaption{Consumption response (narrow range)}
+  \begin{tikzpicture}
+    \node[anchor=south west, inner sep=0] (ordersplot) at (0,0)
+      {\includegraphics[width=\linewidth]{fig04b.pdf}};
+    \begin{scope}[x={(ordersplot.south east)}, y={(ordersplot.north west)}]
+      \fill[white] (0.002,0.115) rectangle (0.056,0.983);
+      \node[rotate=90, font=\footnotesize] at (0.0286,0.549)
+      {  \% of annual GDP};
+    \end{scope}
+  \end{tikzpicture}
+  \label{fig:higher-orderb}
+\end{subfigure}
+\par\vspace{-6pt}
+\includegraphics[width=\linewidth]{fig04_legend.pdf}
+\caption{Local higher-order approximations to the impact response of aggregate consumption
+}
+\label{fig:higher-order}
+\vspace{10pt}
+\parbox{\linewidth}{\small \textit{Note:} Impact response of aggregate consumption, $\mathcal{C}_0(\Delta)-\mathcal{C}_0(0)$, to a one-time transfer $\Delta$ in the baseline partial-equilibrium model.
+The linear and second- to fourth-order lines are Taylor expansions of $\mathcal C_0(\Delta)$ around $\Delta=0$. The nonlinear response and the linear, second- and third-order approximations use the baseline grid with $800$ points; only the fourth-order approximation uses $10{,}000$ points. See Appendix \ref{app:higher-order} for computational details.}
+
+\end{figure}
+
+\clearpage
+\begin{figure}[t]
+\centering
+\begin{subfigure}[t]{0.47\textwidth}
+    \centering 
+       \subcaption{Baseline GE: output response} {\includegraphics[width=\linewidth]{fig05a.pdf}}
+ \label{fig:ge}
+\end{subfigure}
+\quad
+\begin{subfigure}[t]{0.47\textwidth}     
+    \centering 
+        \subcaption{Flex-wage allocation: real rate response}{\includegraphics[width=\linewidth
+    ]{fig05b.pdf}}
+ \label{fig:flex_real_rate}
+\end{subfigure}
+\caption{Aggregate effects of a one-time transfer in general equilibrium \label{fig:ge_transfer}}
+
+\vspace{7pt}
+\noindent\begin{minipage}{0.99\textwidth}
+{\small
+\emph{Notes: } The left panel presents the first-quarter output response with sticky wages. The right panel presents the first-quarter real interest-rate response with flexible wages. Rate deviations are annualized and expressed in percentage points.}
+\end{minipage} 
+\end{figure}
+
+\clearpage
+\begin{figure}[t]
+\centering
+  \begin{subfigure}[t]{0.32\linewidth}\centering
+    \subcaption{Output}
+    \includegraphics[width=1.1\linewidth]{fig06a.pdf}
+  \end{subfigure}%
+  \hfill
+  \begin{subfigure}[t]{0.32\linewidth}\centering
+    \subcaption{Real rate}
+    \includegraphics[width=1.1\linewidth]{fig06b.pdf}
+  \end{subfigure}%
+  \hfill
+  \begin{subfigure}[t]{0.32\linewidth}\centering
+    \subcaption{Inflation}
+    \includegraphics[width=1.1\linewidth]{fig06c.pdf}
+  \end{subfigure}
+
+  \vspace{4pt}
+  \includegraphics[width=\linewidth]{fig06_legend.pdf}
+\caption{Dynamic responses} \label{fig:ge_fixed_share_irf}
+
+\vspace{7pt}
+\noindent\begin{minipage}{0.99\textwidth}
+{\small
+\emph{Notes: } Impulse responses to a one-time transfer of 1\% of annual GDP at $t=0$ in the baseline general-equilibrium model. The  purple dashed  line is the nonlinear solution when households that are borrowing constrained in the steady state consume all of their cash-on-hand at $t=0$. Output is in percent of steady-state quarterly output; the real rate and inflation are annualized and in percentage points.}
+\end{minipage}
+\end{figure}
+
+\clearpage
+\begin{figure}[t]\centering
+  \begin{minipage}[c]{0.68\linewidth}\centering
+    \vspace{0.15em}
+  \hspace*{-1cm} \includegraphics[width=1.05\linewidth]{fig07.pdf}%
+  \end{minipage}
+  \hspace{\dimexpr 0.04\linewidth - 1.6cm\relax}
+  \begin{minipage}[c]{0.28\linewidth}\centering
+    \includegraphics[width=1.55\linewidth]{fig07_legend.pdf}
+  \end{minipage}
+  \caption{Sensitivity in HANK}
+  \label{fig:ge_lnl_impact}
+    \vspace{7pt}
+  \noindent\begin{minipage}{0.99\textwidth}
+\small{
+\textit{Notes:} The figure presents the ratio of the linear to the nonlinear first-quarter output response for different model specifications.}
+\end{minipage}
+\end{figure}
+
+\clearpage
+\begin{figure}[!tt]
+\centering
+\begin{subfigure}[t]{0.49\linewidth}\centering
+  \subcaption{Across transfer recipients}
+  \includegraphics[width=\linewidth]{fig08a.pdf}
+  \label{fig:targeted_by_share}
+  \label{fig:lnl_targeting}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\linewidth}\centering
+  \subcaption{Across shocks}
+  \includegraphics[width=\linewidth]{fig08b.pdf}
+  \label{fig:lnl_other_shocks}
+\end{subfigure}
+
+\vspace{-5pt}
+\hfill
+\includegraphics[width=0.70\linewidth]{fig08b_legend.pdf}
+\caption[Nonlinearities across targeted transfers and across shocks]{Nonlinearities across targeted transfers and across shocks}
+\label{fig:nonlinearities}
+
+\vspace{6pt}
+\parbox{0.99\linewidth}{\small\emph{Note:} Both panels report the ratio of the linear to the nonlinear first-quarter response (L/N).  Panel~(a) holds the transfer fixed at $1\%$ of annual GDP and gives it only to the lowest-income households; the horizontal axis shows the share of households that receive the transfer. The partial-equilibrium line reports the response of consumption and the general-equilibrium line that of output. Panel~(b) shows the output response in general equilibrium to six shocks, each measured in its own units on the horizontal axis: the baseline transfer and the transfer announcement (a transfer announced at $t=0$ and paid at $t=1$) in percent of annual GDP; the monetary shock \(\varepsilon_i\) in annualized percentage points, such that \(i_t=\bar i+\phi_\pi(\pi_t-\bar\pi)-\varepsilon_i\); the productivity shock $100(Z_0-1)$, where output is $Y_t=Z_tN_t$ and $Z_t=1$ for $t\geq1$, and the discount-factor shock \(\tilde\beta_{i0}=\beta_i(1-\varepsilon_\beta)\), measured by $100\varepsilon_\beta$, both in percent; and the one-quarter labor-tax cut, measured by its ex-ante revenue loss \(\varepsilon_\tau\) in percent of annual GDP \((\tau_0=\tau-4\varepsilon_\tau)\).}
+
+\end{figure}
+
+\clearpage
+\begingroup
+\renewcommand{\thetable}{A.\arabic{table}}
+\renewcommand{\theHtable}{A.\arabic{table}}
+\setcounter{table}{0}
+\input{output/appendix_tables/table_a1.tex}
+
+\input{output/appendix_tables/table_a2.tex}
+
+\input{output/appendix_tables/table_a3.tex}
+
+\input{output/appendix_tables/table_a4.tex}
+
+\endgroup
+
+\clearpage
+\singlespacing
+\raggedbottom
+\setlength{\intextsep}{8pt}
+\renewcommand{\thefigure}{C.\arabic{figure}}
+\renewcommand{\theHfigure}{C.\arabic{figure}}
+\setcounter{figure}{0}
+\begin{figure}[H]
+\caption{Finite-difference, exact and recursion values of the second and third derivatives}
+\centering
+\begin{subfigure}[t]{0.49\linewidth}
+\centering
+\subcaption{Second derivative}
+\includegraphics[width=\linewidth]{figC1a.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\linewidth}
+\centering
+\subcaption{Third derivative}
+\includegraphics[width=\linewidth]{figC1b.pdf}
+\end{subfigure}
+\label{figapp:fd_plateau}
+\vspace{4pt}
+\parbox{\linewidth}{\small\textit{Note:} Finite-difference, exact and recursion values of $\mathcal{C}_0''(0)$ (panel a) and $\mathcal{C}_0'''(0)$ (panel b), as a function of the step $h$ ($\sigma_N=0.005$). Finite differences are central, with Richardson extrapolation for $\mathcal{C}_0''(0)$. Exact: equation~\eqref{eq:knot-derivatives}. Recursion: equations~\eqref{eq:C2} and~\eqref{eq:C3}, with the policy derivatives from the recursions of Appendix~\ref{app:proof}.}
+\end{figure}
+
+\begin{figure}[H]
+\caption{Ratio of the linear to the nonlinear response, by noise shock and asset grid}
+\centering
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{By noise shock}
+\includegraphics[width=\linewidth]{figC2a.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{By noise shock, selected transfers}
+\includegraphics[width=\linewidth]{figC2b.pdf}
+\end{subfigure}
+
+\vspace{0.2cm}
+\includegraphics[width=\linewidth]{figC2a_legend.pdf}
+
+\vspace{0.3cm}
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{By asset grid, partial equilibrium}
+\includegraphics[width=\linewidth]{figC2c.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{By asset grid, general equilibrium}
+\includegraphics[width=\linewidth]{figC2d.pdf}
+\end{subfigure}
+\label{figapp:nr-noise-grid}
+\vspace{4pt}
+\parbox{\linewidth}{\small\textit{Note:} Ratio of the linear to the nonlinear impact consumption response (L/N). Panel (a): by transfer size, for noise shocks with standard deviation $\sigma_N$ between 0.001 and 0.05 (legend below the panel) on the 800-point grid. Panel (b): L/N for transfers of 0.25\%, 0.5\% and 1\% of annual GDP, by $\sigma_N$. Panels (c) and (d): by transfer size, with $\sigma_N=0.005$, on asset grids with 640, 800 (baseline) and 960 points; the grids with 640 and 960 points refine those with 400 and 800 points only at low asset levels. Discount factors of the baseline calibration in every case.}
+\end{figure}
+
+\begin{figure}[H]
+\caption{Local approximations to the impact consumption response, by noise shock and asset grid}
+\centering
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{Baseline}
+\includegraphics[width=\linewidth]{figC3a.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{$\sigma_N=0.01$, $n_a=800$}
+\includegraphics[width=\linewidth]{figC3b.pdf}
+\end{subfigure}
+
+\vspace{0.3cm}
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{$\sigma_N=0.005$, $n_a=400$}
+\includegraphics[width=\linewidth]{figC3c.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\linewidth}\centering
+\subcaption{$\sigma_N=0.005$, $n_a=3{,}200$}
+\includegraphics[width=\linewidth]{figC3d.pdf}
+\end{subfigure}
+
+\vspace{0.2cm}
+\includegraphics[width=\linewidth]{fig04_legend.pdf}
+\label{figapp:orders-noise-grid}
+\end{figure}
+
+\renewcommand{\thefigure}{E.\arabic{figure}}
+\renewcommand{\theHfigure}{E.\arabic{figure}}
+\setcounter{figure}{0}
+\begin{figure}[H]
+\caption{Ratio of Linear to Nonlinear First-Year Aggregate Consumption Responses}
+ \begin{minipage}[t]{\linewidth}
+\label{figapp-annual:pe_lnl_ratio}%
+\vspace{0pt}
+\makebox[\linewidth][l]{
+\begin{minipage}[t]{0.68\linewidth}%
+\includegraphics[width=\linewidth]{figE1.pdf}%
+\end{minipage}%
+\hspace{\dimexpr 0.04\linewidth - 1cm\relax}%
+\begin{minipage}[t]{0.28\linewidth}%
+\vspace{-5.9cm}
+\centering
+\includegraphics[width=1.2\linewidth]{fig02b_legend.pdf}%
+\end{minipage}}
+\end{minipage}     
+
+\vspace{4pt}
+
+\parbox{0.99\linewidth}{\emph{Note:} The figure presents the ratio of the linear to the nonlinear consumption response over the first four quarters, for different model specifications, in the partial-equilibrium model.}
+\end{figure}
+
+\clearpage
+\begin{figure}[H]
+\centering
+  \caption{Targeted versus Untargeted Transfers in Partial Equilibrium}
+\includegraphics[width=0.76\linewidth]{figE2.pdf}
+    \label{fig:targeted_pe_lnl_bygroup}
+        \vspace{4pt}
+     \small{
+     \parbox{0.99\linewidth}{\emph{Note:} Ratio of the linear to the nonlinear partial-equilibrium impact consumption response to a one-time transfer, as a function of transfer size, when the period-0 transfer is directed to all households, the bottom 50\%, or the bottom 20\% of the income distribution. }}
+     \end{figure}
+
+\begin{figure}[H]
+\centering
+    \caption{Targeted Transfers in Partial Equilibrium}
+\includegraphics[width=0.76\linewidth]{figE3.pdf}
+    \label{fig:targeted_pe}
+        \vspace{4pt}
+     \small{
+     \parbox{0.99\linewidth}{\emph{Note:} Consumption response in the baseline partial-equilibrium model where transfers in period 0 are directed toward households in the bottom 20\% of the income distribution. Partial-equilibrium counterpart of Figure~\ref{fig:targeted}.}}
+     \end{figure}
+\clearpage
+
+\begin{figure}[H]
+\caption{Share of the linear--nonlinear gap explained by movement in the constrained share}
+    \centering
+    \includegraphics[width=0.72\linewidth]{figE4.pdf}%
+    \vspace{5pt}
+    \parbox{0.96\linewidth}{\small\emph{Note:} Share of the gap between the linear and nonlinear impact consumption responses accounted for by households moving off the constraint, the first term of \eqref{eq:split1}, as a function of transfer size. }
+    \label{fig:constraint-gap-share}
+\end{figure}
+
+\begin{figure}[H]
+\caption{Arrival rates, the constrained share, and nonlinearity}
+\centering
+\begin{subfigure}[t]{0.40\textwidth}\centering
+  \subcaption{Constrained share: transitory}
+  \includegraphics[width=\linewidth]{figE5a.pdf}
+\end{subfigure}\hspace{0.05\textwidth}
+\begin{subfigure}[t]{0.40\textwidth}\centering
+  \subcaption{Constrained share: persistent}
+  \includegraphics[width=\linewidth]{figE5b.pdf}
+\end{subfigure}
+
+\vspace{2pt}
+\begin{subfigure}[t]{0.40\textwidth}\centering
+  \subcaption{Linear/nonlinear, PE: transitory}
+  \includegraphics[width=\linewidth]{figE5c.pdf}
+\end{subfigure}\hspace{0.05\textwidth}
+\begin{subfigure}[t]{0.40\textwidth}\centering
+  \subcaption{Linear/nonlinear, PE: persistent}
+  \includegraphics[width=\linewidth]{figE5d.pdf}
+\end{subfigure}
+
+\vspace{9pt}
+\parbox{0.99\linewidth}{\small\emph{Note:} 
+Panels (a) and (b) report the steady-state share of constrained households; panels (c) and (d) report the ratio of the linear to the nonlinear impact consumption response to a one-time transfer of $1\%$ of annual GDP.
+Each
+curve varies one arrival rate, holding the other at its estimated value ($\lambda_\eta=0.237$ or $\lambda_\varepsilon=0.073$), the persistence at $0.987$, and total persistent and transitory risk ($\lambda_\eta\sigma_\eta^2$ and $\lambda_\varepsilon\sigma_\varepsilon^2$) at their estimated values. The rest of the parameters are recalibrated.
+The diamond is the estimated calibration. 
+}
+\label{fig:arrival-rates}
+\end{figure}
+
+\begin{figure}[H]
+\caption{Higher-order local approximations across robustness calibrations}
+\centering
+\begin{subfigure}[t]{0.49\textwidth}\centering
+  \subcaption{Second-order/nonlinear ratio}
+  \includegraphics[width=\linewidth]{figE6a.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.49\textwidth}\centering
+  \subcaption{Third-order/nonlinear ratio}
+  \includegraphics[width=\linewidth]{figE6b.pdf}
+\end{subfigure}
+
+\vspace{4pt}
+\includegraphics[width=0.999\linewidth]{figE6_legend.pdf}
+\vspace{8pt}
+\parbox{0.99\linewidth}{\small\emph{Note:} Each line reports the indicated local approximation divided by the nonlinear impact consumption response. 
+}
+\label{fig:higher-order-robustness}
+\end{figure}
+
+\renewcommand{\thefigure}{F.\arabic{figure}}
+\renewcommand{\theHfigure}{F.\arabic{figure}}
+\setcounter{figure}{0}
+\begin{figure}[H]
+\caption{Exact response and local approximations}
+\centering
+\pgfplotsset{noteaxis/.style={width=3.1in, height=2.385in, xmin=0, xmax=2.5, ymin=0, ymax=0.65,
+  xtick={0,1,2}, ytick={0,0.2,0.4,0.6}, xlabel={Transfer $\Delta$},
+  tick label style={font=\small}, label style={font=\small},
+  legend style={draw=none, fill=none, font=\footnotesize, at={(0.02,0.99)}, anchor=north west},
+  legend cell align=left, axis line style={line width=0.5pt}, tick align=inside}}
+\begin{subfigure}[t]{0.48\linewidth}\centering
+  \subcaption{Uniform }
+\begin{tikzpicture}
+\begin{axis}[noteaxis, ylabel={$\mathcal C_0(\Delta)-\mathcal C_0(0)$}]
+\addplot[domain=0:2.5, samples=2, very thick, dashed, color={rgb,1:red,0.7;green,0;blue,0}] {0.25*x};
+\addlegendentry{Linear}
+\addplot[domain=0:2.5, samples=120, very thick, dotted, color={rgb,1:red,0;green,0.45;blue,0.74}] {0.25*x-0.09375*x^2};
+\addlegendentry{Any order $n\ge2$}
+\addplot[domain=0:2.5, samples=200, very thick, color={rgb,1:red,0;green,0.5;blue,0}]
+  {(x<=1)*(0.25*x-0.09375*x^2)+(x>1)*(0.0625*x+0.09375)};
+\addlegendentry{Exact}
+\draw[gray, dashed] (axis cs:1,0) -- (axis cs:1,0.65);
+\end{axis}
+\end{tikzpicture}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\linewidth}\centering
+  \subcaption{Triangular }
+\begin{tikzpicture}
+\begin{axis}[noteaxis]
+\addplot[domain=0:2.5, samples=2, very thick, dashed, color={rgb,1:red,0.7;green,0;blue,0}] {0.25*x};
+\addlegendentry{Linear}
+\addplot[domain=0:2.5, samples=120, very thick, dotted, color={rgb,1:red,0;green,0.45;blue,0.74}] {0.25*x-0.1875*x^2};
+\addlegendentry{Second order}
+\addplot[domain=0:2.5, samples=120, very thick, dashdotted, color={rgb,1:red,0.8;green,0.47;blue,0.66}] {0.25*x-0.1875*x^2+0.0625*x^3};
+\addlegendentry{Any order $n\ge3$}
+\addplot[domain=0:2.5, samples=200, very thick, color={rgb,1:red,0;green,0.5;blue,0}]
+  {(x<=1)*(0.25*x-0.1875*x^2+0.0625*x^3)+(x>1)*(0.0625*x+0.0625)};
+\addlegendentry{Exact}
+\draw[gray, dashed] (axis cs:1,0) -- (axis cs:1,0.65);
+\end{axis}
+\end{tikzpicture}
+\end{subfigure}
+\label{fig:examples}
+\vspace{4pt}
+\parbox{\linewidth}{\small\singlespacing\textit{Note:} $\beta=15/16$, $y=1$, and $G$ is uniform on $[0,5]$ in panel (a) and triangular on $[0,5]$ with mode $1$ in panel (b), so that $\bar\Lambda=0.2$ in both panels. The gray dashed line represents the value of $\Delta$ at which the borrowing constraint stops binding for all households, $\bar\Delta=1$.}
+\end{figure}
+
+\clearpage
+\renewcommand{\thefigure}{G.\arabic{figure}}
+\renewcommand{\theHfigure}{G.\arabic{figure}}
+\setcounter{figure}{0}
+\begin{figure}[H]
+\centering
+    \caption{Targeted Transfers in General Equilibrium}
+\includegraphics[width=0.76\linewidth]{figG1.pdf}
+    \label{fig:targeted}
+        \vspace{4pt}
+     \small{
+     \parbox{0.99\linewidth}{\emph{Note:} Output response in the baseline HANK model where transfers in period 0 are directed toward households in the bottom 20\% of the income distribution.} }
+     \end{figure}
+
+\begin{figure}[H]
+\centering
+    \caption[Targeted versus Untargeted Transfers in General Equilibrium]{Targeted versus Untargeted Transfers in General Equilibrium}
+\includegraphics[width=0.76\linewidth]{figG2.pdf}
+    \label{fig:targeted_GE1}
+        \vspace{4pt}
+     \small{
+     \parbox{0.99\linewidth}{\emph{Note:} The figure presents the ratio of the linear to the nonlinear general-equilibrium impact output response to a one-time transfer, as a function of transfer size, when the period-0 transfer is directed to all households, the bottom 50\%, or the bottom 20\% of the income distribution. }}
+     \end{figure}
+\clearpage
+
+\clearpage
+\begin{figure}[H]
+\centering
+    \caption{Fiscal Expansions and Contractions}
+  \includegraphics[width=0.76\linewidth]{figG3.pdf}
+    \label{figapp:contraction}
+        \vspace{4pt}
+     \small{
+     \parbox{0.99\linewidth}{\emph{Note:} First-quarter output response in the baseline HANK model to one-time lump-sum transfers of both signs, expansions ($\Delta>0$) and contractions ($\Delta<0$), in percent of annual GDP.  
+     }}
+\end{figure}
+
+ \begin{figure}[H]
+ \centering
+      \caption[Real Interest Rate Response with Flexible Wages and Household Labor Supply]{Real Interest Rate Response with Flexible Wages and Household Labor Supply}
+      \vspace{-10pt}
+     \centering
+     \includegraphics[width=0.76\linewidth]{figG4.pdf}
+   
+     \vspace{4pt}
+     \small{
+     \parbox{0.99\linewidth}{\emph{Note:} First-quarter real interest-rate response, in the linear and nonlinear solutions, in an economy with flexible prices and wages in which households choose labor supply, as a function of the transfer size in percent of annual GDP. Rate deviations are annualized and expressed in percentage points.} \label{figapp:IRF-real-hh}}
+         
+ \end{figure}
+\clearpage
+
+\begin{figure}[H]\centering
+  \caption{  Sensitivity in HANK: Annual Responses}
+  \begin{minipage}[c]{0.68\linewidth}\centering
+    \vspace{0.15em}
+\includegraphics[width=1.05\linewidth]{figG5.pdf}%
+  \end{minipage}
+  \hspace{\dimexpr 0.04\linewidth - 1.1cm\relax}
+  \begin{minipage}[c]{0.28\linewidth}\centering
+    \includegraphics[width=1.5\linewidth]{fig07_legend.pdf}
+  \end{minipage}
+  \label{figapp-annual:ge_lnl_ratio}
+ 
+  \vspace{4pt}
+  \small{
+       \parbox{0.99\linewidth}{\emph{Note:} The figure presents the ratio of the linear to the nonlinear output response over the first four quarters, for different model specifications, in the general-equilibrium model.} }
+\end{figure}
+
+\begin{figure}[H]
+\caption{Impulse Responses in the Baseline HANK Model}
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Output}
+    \label{figapp:baseline_output}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG6a.pdf}
+  \end{subfigure}%
+  \hfill
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Real rate}
+    \label{figapp:baseline_real_rate}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG6b.pdf}
+  \end{subfigure}
+  \vspace{1.5em}
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Inflation}
+    \label{figapp:baseline_inflation}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG6c.pdf}
+  \end{subfigure}%
+  \hfill
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Nominal rate}
+    \label{figapp:baseline_nominal_rate}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG6d.pdf}
+  \end{subfigure}
+\vspace{4pt}
+\small{
+\parbox{0.99\linewidth}{\emph{Note:} Output, real rate, inflation, and nominal rate for a transfer equal to 1\% of annual GDP. All variables are expressed as deviations from steady state. Output is expressed as a percent deviation from steady-state quarterly output.
+The real rate, inflation, and nominal rate are expressed as annualized percentage-point deviations.}} \label{figapp:IRF}
+\end{figure}
+
+\begin{figure}[H]
+\caption{Impulse Responses: FTPL (Unfunded Fiscal Stimulus)}
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Output}
+    \label{figapp:ftpl_output}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG7a.pdf}
+  \end{subfigure}%
+  \hfill
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Real rate}
+    \label{figapp:ftpl_real_rate}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG7b.pdf}
+  \end{subfigure}
+  \vspace{1.5em}
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Inflation}
+    \label{figapp:ftpl_inflation}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG7c.pdf}
+  \end{subfigure}%
+  \hfill
+  \begin{subfigure}[t]{0.48\linewidth}\centering
+    \subcaption{Nominal rate}
+    \label{figapp:ftpl_nominal_rate}
+    \vspace{-0.6em}
+    \includegraphics[width=\linewidth]{figG7d.pdf}
+  \end{subfigure}
+\vspace{4pt}
+\parbox{0.99\linewidth}{ \small{\emph{Note:} Output, real rate, inflation, and nominal rate for a transfer equal to 1\% of annual GDP. In this version of the model, the government issues nominal debt and $\phi_B=\phi_\pi=0$ (Section~\ref{subsec:ge_robustness}), so the nominal rate is pegged at $\bar i$. All variables are expressed as deviations from steady state. Output is expressed as a percent deviation from steady-state quarterly output.
+The real rate, inflation, and nominal rate are expressed as annualized percentage-point deviations. }}  \label{figapp:FTPL}
+\end{figure}
+
+\clearpage
+\renewcommand{\thefigure}{H.\arabic{figure}}
+\renewcommand{\theHfigure}{H.\arabic{figure}}
+\setcounter{figure}{0}
+\begin{figure}[H]
+\centering
+\caption{Nonlinearities in the Output Response across Shocks}
+\label{fig:nonlinearities-shock-levels}
+\vspace{0.2em}
+
+\begin{subfigure}[t]{0.38\linewidth}\centering
+  \subcaption{Monetary policy}
+  \includegraphics[width=\linewidth]{figH1a.pdf}
+\end{subfigure}%
+\hspace{0.04\linewidth}
+\begin{subfigure}[t]{0.38\linewidth}\centering
+  \subcaption{TFP}
+  \includegraphics[width=\linewidth]{figH1b.pdf}
+  \label{fig:size_tfp}%
+\end{subfigure}
+
+\vspace{0.2em}
+
+\begin{subfigure}[t]{0.38\linewidth}\centering
+  \subcaption{Discount factor}
+  \includegraphics[width=\linewidth, trim={0 0 0 0.2cm}, clip]{figH1c.pdf}
+\end{subfigure}%
+\hspace{0.04\linewidth}
+\begin{subfigure}[t]{0.38\linewidth}\centering
+  \subcaption{Labor-tax cut}
+  \includegraphics[width=\linewidth, trim={0 0 0 0.2cm}, clip]{figH1d.pdf}
+  \label{fig:size_tau}%
+\end{subfigure}
+
+\vspace{0.2em}
+
+\begin{subfigure}[t]{0.38\linewidth}\centering
+  \subcaption{Anticipated transfer}
+  \includegraphics[width=\linewidth, trim={0 0 0 0.2cm}, clip]{figH1e.pdf}
+\end{subfigure}%
+
+\vspace{4pt}
+\parbox{0.99\linewidth}{\small{\emph{Note:} First-quarter output response against the size of each shock, measured as follows. Each shock lasts one quarter. (a)~Monetary shock, $i_t=\bar i+\phi_\pi(\pi_t-\bar\pi)-\varepsilon_i$, shown as $-\varepsilon_i$ in annualized percentage points. (b)~Productivity, $Z_0-1$, in percent. (c)~Discount-factor shock $\widetilde\beta_{i0}=\beta_i(1-\varepsilon_\beta)$, shown as the mean $\bar\beta_0=\bar\beta(1-\varepsilon_\beta)$, with $\bar\beta=0.976$. (d)~Labor-tax cut $\varepsilon_\tau$, its ex-ante revenue loss in percent of annual GDP ($\tau_0=\tau-4\varepsilon_\tau$, $\tau=27.4\%$). (e)~Transfer $\Delta$ announced at $t=0$ and paid at $t=1$. }
+}
+\end{figure}
+
+
+\clearpage
+\begingroup
+\providecommand{\bnum}[1]{{\fontseries{b}\selectfont #1}}
+\providecommand{\bneg}{\ooalign{\hphantom{$-$}\cr\hidewidth$\boldsymbol{-}$\hidewidth\cr}}
+\renewcommand{\thetable}{C.\arabic{table}}
+\renewcommand{\theHtable}{C.\arabic{table}}
+\setcounter{table}{0}
+\input{output/appendix_tables/table_c1.tex}
+
+\input{output/appendix_tables/table_c2.tex}
+
+\input{output/appendix_tables/table_c3.tex}
+
+\endgroup
+
+\end{document}

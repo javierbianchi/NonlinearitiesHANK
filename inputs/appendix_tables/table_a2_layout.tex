@@ -1,0 +1,29 @@
+\begin{table}[ht]
+\vspace{10pt}
+\centering
+\caption{Imported KV income parameters and numerical discretization}
+\label{tab:income_params}
+\begin{tabular}{llcc}
+\toprule
+Parameter & Description & Symbol & Value \\
+\midrule
+\multicolumn{4}{l}{\textit{A. Structural parameters (KV)%, Table A.2, row 3
+}} \\[2pt]
+AR(1) persistence         & Persistent component  & $\phi_z$           & 0.987 \\
+Persistent shock variance &  {Conditional variance}   & $\sigma_\eta^2$    & 0.0516 \\
+Transitory shock variance & {Conditional variance}   & $\sigma_\varepsilon^2$ & 1.6243 \\
+Persistent arrival rate   & Quarterly probability & $\lambda_\eta$     & 0.237  \\
+Transitory arrival rate   & Quarterly probability & $\lambda_\varepsilon$ & 0.073  \\
+\midrule
+\multicolumn{4}{l}{\textit{B. Discretization}} \\[2pt]
+Persistent states         & Tauchen grid      & $n_z$                     & 11 \\
+Transitory states         & Gauss--Hermite mixture & $n_\varepsilon$           &  5 \\
+Discrete income nodes &                   & $n_z\times n_\varepsilon$ & 55 \\
+% \midrule
+% \multicolumn{4}{l}{\textit{C. Selected empirical moments (Table~\ref{tab:psid_moments})}} \\[2pt]
+% Variance, lag 0           &                       & $m_{2,0}$ & 0.504 \\
+% Variance, lag 1           &                       & $m_{2,1}$ & 0.142 \\
+% Variance, lag 5           &                       & $m_{2,5}$ & 0.295 \\
+\bottomrule
+\end{tabular}
+\end{table}

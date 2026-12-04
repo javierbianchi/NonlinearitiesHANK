@@ -1,0 +1,7 @@
+{
+  "source": "Paper Table A.1: PSID 1968-2008",
+  "source_tex": "paper source: main.tex",
+  "classification": "fixed empirical input, not a model output",
+  "raw_microdata_available_in_replication_folder": false,
+  "note": "Values are retained as cited empirical inputs; no claim of a fresh PSID microdata re-estimation."
+}

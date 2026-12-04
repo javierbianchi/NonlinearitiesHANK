@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\centering
+\caption[Nonlinearity and accuracy of the local approximations, by noise shock and asset grid]{Nonlinearity and accuracy of the local approximations, by noise shock and asset grid \label{tab:robust-noise}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & \shortstack{Constrained\\(\%)} & \multicolumn{3}{c}{L/N for transfer $\Delta$} & \multicolumn{3}{c}{\shortstack{Less accurate than linear\\above (\% of GDP)}}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+ & & $0.25\%$ & $1\%$ & $10\%$ & 2nd order & 3rd order & 4th order \\
+\midrule
+\multicolumn{8}{l}{\emph{A. Noise shock, $\sigma_N$ ($n_a=800$)}}\\[2pt]
+0.001 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+0.0025 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+\bnum{0.005} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+%0.0075 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+%0.01 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+%0.02 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+0.05 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+%0.075 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+0.1 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+\midrule
+\multicolumn{8}{l}{\emph{B. Asset grid, $n_a$ ($\sigma_N=0.005$)}}\\[2pt]
+400 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+\bnum{800} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+1{,}600 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+%3{,}200 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+9{,}000 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+10{,}000 & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} & \textit{pending} \\
+\bottomrule
+\end{tabular*}
+
+\vspace{5pt}
+\parbox{0.97\linewidth}{\footnotesize \emph{Note:} Constrained: steady-state share of households at the borrowing constraint. L/N: ratio of the linear to the nonlinear impact response of aggregate consumption to a one-time transfer $\Delta$, in \% of annual GDP. Last three columns: transfer, in \% of annual GDP, above which the Taylor approximation of the given order is further from the nonlinear impact response than the linear approximation.  Bold: baseline ($\sigma_N=0.005$, $n_a=800$). The $10{,}000$-point row gives the grid used for the fourth-order line in Figure~\ref{fig:higher-order}; its nonlinear, linear, second-order and third-order lines use the baseline $800$-point grid. All grids are plain double-exponential grids on the baseline asset range. Discount factors of the frozen November 18 baseline calibration in every row. Except for the daggered mixed-grid baseline entry, accuracy cutoffs are the first crossings found between $0.001$ and $10$ percent of annual GDP; $>10$ denotes no crossing in that range. Partial equilibrium.}
+\end{table}

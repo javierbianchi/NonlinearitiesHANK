@@ -1,0 +1,31 @@
+\begin{table}[h!]
+\centering
+\caption{Calibration: parameter values and steady-state moments across PE scenarios}
+\label{tab:pe_calib}
+\small
+\begin{tabular}{lcccc}
+\hline\hline
+ & \multicolumn{2}{c}{Parameters} & \multicolumn{2}{c}{Moments} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Scenario & $\bar{\beta}$ & $\sigma_\beta$ & Avg.\ MPC & $A/Y$ \\
+\hline
+Baseline                                      & 0.976 & 0.008 & 0.25 & 1.00 \\
+$\lambda_\varepsilon=0.25$ & 0.972 & 0.010 & 0.25 & 1.00 \\
+No $\beta$ heterog., $A/Y = 1$                        & 0.987 & 0     & 0.12 & 1.00 \\
+No $\beta$ heterog., $A/Y = 4$                        & 0.992 & 0     & 0.05 & 4.00 \\
+\hline
+Stochastic $\beta$                  & 0.983 & 0.029$^\dagger$ & 0.25 & 1.00 \\
+Finite lives                          & 0.982 & 0.008 & 0.25 & 1.00 \\
+Lower transfers    & 0.971 & 0.011 & 0.25 & 1.00 \\
+Natural debt limit                                     & 0.963 & 0.015 & 0.25 & 1.00 \\
+Endogenous labor supply                & 0.964 & 0.009 & 0.25 & 1.00 \\
+ARS income process                     & 0.976 & 0.006 & 0.25 & 1.00 \\
+\hline\hline
+\end{tabular}
+\vspace{10pt}
+
+\parbox{0.9\linewidth}{\vspace{4pt}\footnotesize
+\emph{Note:}  In the economies with permanent discount factors, the five types lie on an equally spaced grid, $\beta_j=\bar\beta+(j-3)\sigma_\beta$, and each type makes up one fifth of households, so $\bar\beta$ is the mean and $\sigma_\beta$ the spacing between adjacent support points; the cross-sectional standard deviation of the discount factor is $\sqrt2\,\sigma_\beta$. $^\dagger$ In the stochastic-$\beta$ economy, $\bar\beta$ and $\sigma_\beta$ are the unconditional mean and standard deviation of an untruncated five-state Rouwenhorst AR(1) with persistence $0.99$, whose stationary population weights are $\{1,4,6,4,1\}/16$. After imposing the upper bound that keeps $\beta(1+r)<1$ (about $0.995$), the realized support is $[0.925,\,0.995]$, with realized mean $0.976$ and standard deviation $0.020$. Avg.\ MPC is the average quarterly MPC out of a one-time \$1,000 windfall. $A/Y$ is the ratio of household assets to annual GDP. The versions of the model are as follows: \textit{$\lambda_\varepsilon=0.25$}: transitory shocks arrive on average once per year ($\lambda_\varepsilon=0.25$ instead of $0.073$), and $\sigma_\varepsilon^2$ is lowered to keep the variance of the transitory component, $\lambda_\varepsilon\sigma_\varepsilon^2$, at its estimated value. \textit{No $\beta$ heterog.\ (A/Y\,=\,1)} and \textit{No $\beta$ heterog.\ (A/Y\,=\,4)} are versions without discount-factor heterogeneity, calibrated to match aggregate wealth-to-annual-GDP ratios of 1 and 4, respectively. \textit{Stochastic $\beta$}: discount factors follow an idiosyncratic AR(1) process with autocorrelation   $\rho_\beta = 0.990$. \textit{Finite lives}: a life-cycle version with overlapping generations and an annual mortality probability of 2\%. \textit{Lower transfers}: steady-state lump-sum transfers are set to half of the baseline value. \textit{Natural debt limit}: households face a 0.1\% quarterly probability of transitioning to a zero-income state, and their lump-sum transfers are set to zero. \textit{Endogenous labor supply}: households choose hours worked endogenously with isoelastic disutility from labor and unitary Frisch elasticity. \textit{ARS income process}: replaces the baseline idiosyncratic earnings process with the one used in \cite{auclert2024intertemporal}.}
+
+% $A/Y$ is household assets to annual GDP. All heterogeneous-$\beta$ scenarios calibrate $(\bar\beta, \sigma_\beta)$ to jointly target $A/Y = 1$ and MPC $= 0.25$; rep-agent scenarios set $\sigma_\beta = 0$ and calibrate $\bar\beta$ to the stated $A/Y$ or MPC target alone.
+\end{table}

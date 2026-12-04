@@ -1,0 +1,6 @@
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.2
+numba==0.65.0
+sequence-jacobian==1.0.0
+PyMuPDF==1.27.2.3
